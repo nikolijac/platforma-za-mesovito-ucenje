@@ -18,6 +18,47 @@ Ovaj repozitorijum sadrži kompletnu platformu za pripremu kandidata za prijemni
 - **AI ocenjivanje** Automatsko ocenjivanje pisanih odgovora pozivom OpenAI modela uz konfigurabilne parametre.
 - **Statistika** Pregled pojedinačnih rezultata i agregiranih metrika uspešnosti po korisniku.
 
+## Snimci ekrana
+
+### Početna stranica
+Početna stranica platforme sa dashboard pregledom.
+<img width="800" height="auto" alt="Početna stranica platforme" src="https://github.com/user-attachments/assets/f8cffd6a-af80-4147-bc74-a05f4dbd850c" />
+
+### Tok testiranja (za studente)
+
+**Pokretanje novog testa**  
+Pokretanje novog testa od strane učenika.  
+<img width="800" height="auto" alt="Pokretanje novog testa" src="https://github.com/user-attachments/assets/36f67cf1-7e23-4ab7-95ac-db344d55b93f" />
+
+**Pitanje višestrukog izbora**  
+Test sa pitanjem višestrukog izbora.  
+<img width="800" height="auto" alt="Pitanje višestrukog izbora" src="https://github.com/user-attachments/assets/b9144c51-316b-4818-b5ab-2b021c5d2bdf" />
+
+**Pitanje otvorenog tipa**  
+Otvoreno pitanje sa AI ocenjivanjem.  
+<img width="800" height="auto" alt="Pitanje otvorenog tipa" src="https://github.com/user-attachments/assets/2ff18b18-96e7-422d-982d-4e2a9d1abca5" />
+
+**Rezultati testa**  
+Prikaz rezultata završenog testa sa poenima.  
+<img width="800" height="auto" alt="Rezultati testa" src="https://github.com/user-attachments/assets/d193500a-ea22-429e-932f-6d5e7a76b6df" />
+
+### Statistika i analitika
+**Statistika i analitički pregled rezultata**  
+Agregirane metrike uspešnosti po korisniku.  
+<img width="800" height="auto" alt="Statistika rezultata" src="https://github.com/user-attachments/assets/6f31eb17-098d-4d0b-b5c3-3fc4fc1deac3" />
+
+### Paneli za nastavnike i administratore
+
+**Profesorski panel**  
+Nastavnički panel za upravljanje pitanjima.  
+<img width="800" height="auto" alt="Profesorski panel" src="https://github.com/user-attachments/assets/eb2c4726-1e38-4ed8-86df-f95907486e5a" />
+
+**Admin panel**  
+Administrativni panel za upravljanje korisnicima.  
+<img width="800" height="auto" alt="Admin panel" src="https://github.com/user-attachments/assets/afa55908-c06f-4b88-84c7-98e7be38c368" />
+
+
+
 ## Struktura repozitorijuma
 - `app/` FastAPI aplikacija (rute, servisi, šeme, modeli)
 - `frontend/` React klijent sa komponentama za administratora, nastavnike i studente
